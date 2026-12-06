@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- strings.xml: seluruh teks aplikasi dikumpulkan di satu tempat
+     agar mudah diubah tanpa menyentuh layout maupun kode Java. -->
+<resources>
+    <!-- Nama yang tampil di bawah ikon aplikasi -->
+    <string name="app_name">BMIKu</string>
+
+    <!-- Halaman 1: input -->
+    <string name="judul_aplikasi">BMIKu</string>
+    <string name="subjudul_aplikasi">Cek berat badan ideal kamu dengan mudah</string>
+    <string name="judul_kartu_input">Masukkan Data Kamu</string>
+    <string name="hint_nama">Nama (opsional)</string>
+    <string name="hint_berat">Berat badan (kg)</string>
+    <string name="hint_tinggi">Tinggi badan (cm)</string>
+    <string name="tombol_hitung">Hitung BMI</string>
+
+    <!-- Kartu rumus -->
+    <string name="judul_kartu_rumus">Rumus BMI</string>
+    <string name="isi_rumus">BMI = Berat (kg) ÷ Tinggi² (m)</string>
+    <string name="contoh_rumus">Contoh: berat 70 kg dan tinggi 170 cm berarti 70 ÷ (1,70 × 1,70) = 24,2</string>
+
+    <!-- Footer -->
+    <string name="footer">Praktikum Pemrograman Android • Java</string>
+
+    <!-- Halaman 2: hasil -->
+    <string name="judul_hasil">Hasil Perhitungan</string>
+    <string name="sapaan_awal">Halo!</string>
+    <string name="label_bmi">Indeks Massa Tubuh (BMI)</string>
+    <string name="judul_kartu_saran">Saran untuk Kamu</string>
+    <string name="judul_kartu_data">Data yang Kamu Masukkan</string>
+    <string name="label_nama">Nama</string>
+    <string name="label_berat">Berat badan</string>
+    <string name="label_tinggi">Tinggi badan</string>
+    <string name="tombol_hitung_lagi">Hitung Lagi</string>
+</resources>

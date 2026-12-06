@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- bg_header.xml: latar header dengan efek gradasi indigo
+     dan sudut yang membulat. Dipakai header di kedua halaman. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:angle="270"
+        android:endColor="#7986CB"
+        android:startColor="#3F51B5" />
+    <corners android:radius="24dp" />
+</shape>

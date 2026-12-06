@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- bg_badge.xml: bentuk "pil" (sudut sangat membulat) untuk
+     label kategori di halaman hasil.
+     Warna aslinya hijau, tetapi akan DIGANTI dari kode Java
+     dengan setBackgroundTintList() sesuai kategori BMI. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#43A047" />
+    <corners android:radius="50dp" />
+</shape>

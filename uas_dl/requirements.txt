@@ -1,0 +1,25 @@
+# requirements.txt
+# Python 3.12.x (tested on Python 3.12.13)
+# Library yang digunakan pada notebook LSTM_BRI_Prediksi.ipynb
+#
+# Install dengan:  pip install -r requirements.txt
+
+yfinance==1.6.0
+#  ^ real-time stock data source (BBRI.JK downloaded via Yahoo Finance API)
+pandas-datareader==0.11.1
+#  ^ 'datareader' library for real-time financial data access (per user request)
+yahoofinancials==1.20
+#  ^ additional Yahoo Finance data helper (mirrors PDF example imports)
+numpy==2.5.2
+pandas==3.0.5
+scikit-learn==1.9.0
+matplotlib==3.11.1
+#  ^ plotting close price history, train/val/predictions, forecast
+keras==3.15.1
+#  ^ Sequential / Dense / LSTM layers
+tensorflow==2.21.0
+#  ^ backend for keras LSTM layers
+joblib==1.5.3
+ipykernel==7.3.0
+nbformat==5.11.0
+jupyter==1.1.1

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AndroidManifest.xml: "kartu identitas" aplikasi.
+     Semua Activity yang ada di aplikasi WAJIB didaftarkan di sini. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.HitungBMI">
+
+        <!-- Halaman 1: halaman utama (form input).
+             exported=true + intent-filter = Activity pertama yang terbuka
+             saat ikon aplikasi ditekan. -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Halaman 2: halaman hasil perhitungan.
+             exported=false = hanya bisa dibuka dari dalam aplikasi. -->
+        <activity
+            android:name=".HasilActivity"
+            android:exported="false"
+            android:label="Hasil Perhitungan"
+            android:parentActivityName=".MainActivity" />
+    </application>
+
+</manifest>
