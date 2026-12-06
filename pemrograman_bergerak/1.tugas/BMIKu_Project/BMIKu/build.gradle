@@ -1,0 +1,5 @@
+// File build.gradle level PROJECT (root).
+// File ini mengatur plugin yang dipakai seluruh modul di dalam proyek.
+plugins {
+    id 'com.android.application' version '9.5.3' apply false
+}

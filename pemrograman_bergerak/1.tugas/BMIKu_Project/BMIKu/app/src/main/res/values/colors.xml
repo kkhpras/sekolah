@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- colors.xml: kumpulan warna aplikasi.
+     Tema: cerah modern dengan aksen indigo (Material Design). -->
+<resources>
+    <!-- Warna dasar -->
+    <color name="putih">#FFFFFF</color>
+    <color name="latar">#F5F6FA</color>
+    <color name="putihMuda">#D5DCEC</color>
+
+    <!-- Indigo: warna utama aplikasi -->
+    <color name="utama">#3F51B5</color>
+    <color name="utamaGelap">#303F9F</color>
+    <color name="utamaMuda">#C5CAE9</color>
+
+    <!-- Warna teks -->
+    <color name="teksGelap">#263238</color>
+    <color name="teksAbu">#6B7280</color>
+
+    <!-- Warna latar ikon aplikasi (adaptive icon) -->
+    <color name="warnaIkonLatar">#3F51B5</color>
+</resources>

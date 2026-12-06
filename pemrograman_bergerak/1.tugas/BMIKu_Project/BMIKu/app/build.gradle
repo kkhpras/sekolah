@@ -1,0 +1,51 @@
+// File build.gradle level MODULE (folder app).
+// File ini mengatur aplikasi Android itu sendiri: SDK, versi, dan pustaka.
+
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    // Nama paket (package) aplikasi.
+    // Harus sama dengan folder java/com/example/hitungbmi.
+    namespace 'com.example.hitungbmi'
+
+    // Versi Android SDK yang dipakai untuk mengompilasi (Android 14).
+    compileSdk 34
+
+    defaultConfig {
+        // ID unik aplikasi di Google Play (jangan diubah-ubah sembarangan).
+        applicationId "com.example.hitungbmi"
+
+        // Versi Android terendah yang bisa menjalankan aplikasi (Android 7.0).
+        minSdk 24
+
+        // Versi Android yang menjadi target pengujian (Android 14).
+        targetSdk 34
+
+        // Nomor versi internal dan versi yang terlihat pengguna.
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'),
+                    'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    // Pustaka resmi AndroidX: AppCompatActivity + dukungan fitur Android modern.
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+
+    // Pustaka Material Design: MaterialCardView, MaterialButton, TextInputLayout.
+    implementation 'com.google.android.material:material:1.12.0'
+}

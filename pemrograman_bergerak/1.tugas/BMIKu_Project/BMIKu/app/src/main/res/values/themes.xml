@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- themes.xml: tema tampilan aplikasi.
+     Parent Material3 memberi gaya Material Design otomatis
+     (bentuk tombol, kartu, dan kolom input yang modern). -->
+<resources>
+    <style name="Theme.HitungBMI" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Warna utama: dipakai tombol dan garis fokus kolom input -->
+        <item name="colorPrimary">@color/utama</item>
+        <item name="colorOnPrimary">@color/putih</item>
+        <item name="colorPrimaryContainer">@color/utamaMuda</item>
+        <item name="colorOnPrimaryContainer">@color/utamaGelap</item>
+
+        <!-- Baris status (atas) diberi warna indigo gelap -->
+        <item name="android:statusBarColor">@color/utamaGelap</item>
+    </style>
+</resources>
