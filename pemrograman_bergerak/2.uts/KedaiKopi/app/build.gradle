@@ -1,0 +1,38 @@
+// File build.gradle milik modul "app".
+// Di sinilah kita menentukan versi SDK, nama paket, dan library yang dipakai.
+
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.example.kedaikopi'
+    compileSdk 34   // SDK API 34 = Android 14 (sesuai ketentuan tugas)
+
+    defaultConfig {
+        applicationId "com.example.kedaikopi"
+        minSdk 24
+        targetSdk 34  // aplikasi ditargetkan untuk Android 14
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    // Library resmi Android untuk Activity, Fragment, dan komponen dasar
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    // Library Material Design untuk BottomNavigationView, TextInputLayout, dll.
+    implementation 'com.google.android.material:material:1.11.0'
+}

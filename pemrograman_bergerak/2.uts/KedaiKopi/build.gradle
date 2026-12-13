@@ -1,0 +1,6 @@
+// File build.gradle tingkat proyek (level paling atas).
+// Bagian ini hanya mendeklarasikan plugin yang dipakai seluruh aplikasi.
+
+plugins {
+    id 'com.android.application' version '8.2.2' apply false
+}

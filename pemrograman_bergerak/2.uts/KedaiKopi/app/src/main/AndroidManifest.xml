@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- File ini mendaftarkan semua Activity milik aplikasi.
+     SplashScreenActivity dipasang sebagai peluncur (LAUNCHER)
+     karena dialah yang tampil pertama kali saat aplikasi dibuka. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.KedaiKopi">
+
+        <!-- 1. Splash Screen (layar pembuka) -->
+        <activity
+            android:name=".SplashScreenActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 2. Login -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false" />
+
+        <!-- 3. Register -->
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false" />
+
+        <!-- 4. Dashboard (berisi 3 fragment menu bawah) -->
+        <activity
+            android:name=".DashboardActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>

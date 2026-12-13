@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Semua teks aplikasi dikumpulkan di sini agar mudah diubah tanpa menyentuh layout. -->
+<resources>
+
+    <!-- Nama aplikasi -->
+    <string name="app_name">Kedai Kopi</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_title">KEDAI KOPI</string>
+    <string name="splash_subtitle">Tempat Ngopi Paling Nyaman</string>
+    <string name="splash_tagline">Secangkir Semangat di Setiap Pagi</string>
+    <string name="splash_loading">Memuat...</string>
+
+    <!-- Login -->
+    <string name="login_subtitle">Silakan login untuk melanjutkan</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="label_status">Status</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_reset">Reset</string>
+    <string name="login_no_account">Belum punya akun? Buat disini</string>
+
+    <!-- Register -->
+    <string name="register_title">REGISTER</string>
+    <string name="register_subtitle">Buat akun baru untuk melanjutkan</string>
+    <string name="btn_register">Register</string>
+    <string name="register_have_account">Sudah punya akun? Masuk disini</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="btn_logout">Logout</string>
+
+    <!-- Menu navigasi bawah -->
+    <string name="menu_beranda">Beranda</string>
+    <string name="menu_promo">Promo</string>
+    <string name="menu_profil">Profil</string>
+
+    <!-- Fragment Beranda -->
+    <string name="beranda_sapaan">Selamat datang,</string>
+    <string name="beranda_fitur">Fitur Tersedia</string>
+    <string name="beranda_rekomendasi">Rekomendasi Hari Ini</string>
+    <string name="beranda_catatan_user">Fitur khusus Admin (Kelola Menu, Kelola Promo, Laporan) dinonaktifkan untuk status User.</string>
+
+    <!-- Daftar fitur -->
+    <string name="fitur_kelola_menu">Kelola Menu Minuman</string>
+    <string name="fitur_kelola_menu_ket">Tambah dan ubah menu minuman</string>
+    <string name="fitur_kelola_promo">Kelola Promo</string>
+    <string name="fitur_kelola_promo_ket">Atur promo yang sedang berjalan</string>
+    <string name="fitur_laporan">Laporan Penjualan</string>
+    <string name="fitur_laporan_ket">Rekap penjualan harian dan bulanan</string>
+    <string name="fitur_notifikasi">Notifikasi</string>
+    <string name="fitur_notifikasi_ket">Info pesanan dan kabar terbaru</string>
+    <string name="fitur_pengaturan">Pengaturan</string>
+    <string name="fitur_pengaturan_ket">Atur preferensi aplikasi</string>
+    <string name="fitur_bantuan">Bantuan</string>
+    <string name="fitur_bantuan_ket">Pertanyaan yang sering diajukan</string>
+
+    <!-- Rekomendasi menu minuman -->
+    <string name="menu_1">Es Kopi Susu Gula Aren</string>
+    <string name="harga_1">Rp 18.000</string>
+    <string name="menu_2">Americano Dingin</string>
+    <string name="harga_2">Rp 15.000</string>
+    <string name="menu_3">Cappuccino</string>
+    <string name="harga_3">Rp 20.000</string>
+
+    <!-- Fragment Promo -->
+    <string name="promo_judul">Promo Berjalan</string>
+    <string name="promo_1">Promo Pagi</string>
+    <string name="promo_1_ket">Diskon 20% untuk semua menu kopi panas.</string>
+    <string name="promo_1_waktu">Berlaku Senin-Jumat, pukul 07.00-10.00</string>
+    <string name="promo_2">Beli 2 Gratis 1</string>
+    <string name="promo_2_ket">Beli 2 cup ukuran M, gratis 1 cup ukuran S.</string>
+    <string name="promo_2_waktu">Berlaku setiap hari Sabtu</string>
+    <string name="promo_3">Diskon Pelajar</string>
+    <string name="promo_3_ket">Tunjukkan kartu pelajar, dapatkan potongan Rp5.000.</string>
+    <string name="promo_3_waktu">Berlaku setiap hari</string>
+    <string name="promo_4">Happy Hour</string>
+    <string name="promo_4_ket">Es kopi spesial hanya Rp15.000 (normal Rp22.000).</string>
+    <string name="promo_4_waktu">Berlaku pukul 15.00-17.00</string>
+    <string name="promo_catatan">Promo dapat berubah sewaktu-waktu tanpa pemberitahuan.</string>
+
+    <!-- Fragment Profil -->
+    <string name="profil">Profil</string>
+    <string name="profil_info_akun">Informasi Akun</string>
+    <string name="profil_username">Username</string>
+    <string name="profil_akses">Hak Akses</string>
+    <string name="profil_versi">Versi Aplikasi</string>
+    <string name="profil_versi_nilai">1.0</string>
+    <string name="profil_catatan">Aplikasi ini dibuat sebagai contoh tugas pemrograman mobile sederhana.</string>
+
+</resources>

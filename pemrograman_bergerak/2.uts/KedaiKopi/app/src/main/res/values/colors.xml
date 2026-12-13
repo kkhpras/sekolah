@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Palet warna cokelat hangat (tema kedai kopi). -->
+<resources>
+
+    <!-- Warna utama -->
+    <color name="brown">#6F4E37</color>          <!-- cokelat kopi -->
+    <color name="brown_dark">#54382A</color>     <!-- cokelat gelap (status bar) -->
+    <color name="caramel">#C08552</color>        <!-- karamel (aksen) -->
+    <color name="caramel_dark">#9C6230</color>   <!-- karamel gelap (tautan) -->
+    <color name="cream">#FBF5EC</color>           <!-- latar krem hangat -->
+    <color name="text_dark">#3E2A20</color>      <!-- teks utama -->
+    <color name="text_gray">#9C8272</color>      <!-- teks sekunder -->
+    <color name="white">#FFFFFF</color>
+    <color name="divider">#E8DCCF</color>        <!-- garis tepi tipis -->
+
+    <!-- Chip status di Dashboard -->
+    <color name="chip_user_bg">#F2C879</color>   <!-- emas (Akses Terbatas) -->
+    <color name="chip_user_text">#5A4326</color> <!-- teks chip emas -->
+
+    <!-- Warna latar ikon launcher -->
+    <color name="ic_launcher_background">#6F4E37</color>
+
+</resources>

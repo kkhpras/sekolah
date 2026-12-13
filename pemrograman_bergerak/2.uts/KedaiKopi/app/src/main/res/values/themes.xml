@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tema aplikasi: Material 3 tanpa ActionBar (TitleBar) agar tampilan bersih. -->
+<resources>
+
+    <style name="Theme.KedaiKopi" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Cokelat kopi sebagai warna utama tombol/ikon aktif -->
+        <item name="colorPrimary">@color/brown</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Karamel sebagai warna sekunder -->
+        <item name="colorSecondary">@color/caramel</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <!-- Latar krem hangat -->
+        <item name="android:colorBackground">@color/cream</item>
+        <item name="colorSurface">@color/white</item>
+        <!-- Bar status (paling atas) berwarna cokelat gelap -->
+        <item name="android:statusBarColor">@color/brown_dark</item>
+    </style>
+
+</resources>

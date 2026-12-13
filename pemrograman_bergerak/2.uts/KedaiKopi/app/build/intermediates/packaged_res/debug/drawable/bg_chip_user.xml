@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Chip status User: pil emas, teks cokelat tua. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/chip_user_bg" />
+    <corners android:radius="24dp" />
+</shape>
