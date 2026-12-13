@@ -91,8 +91,19 @@ concurrency memakai `pg_advisory_xact_lock`).
 
 ### 1. Database (PostgreSQL + PostGIS)
 
-PostgreSQL sudah berjalan pada socket Unix `/home/z/my-project/pg/.s.PGSQL.5433`,
-database `jalankita` sudah dibuat dan ekstensi `postgis` sudah dimuat.
+Untuk setup lokal di WSL Ubuntu, jalankan PostgreSQL + PostGIS dengan Docker
+Compose (file compose disimpan di `~/proyek/docker-compose.yml`):
+
+```bash
+cd ~/proyek
+docker compose up -d
+```
+
+Port `5433` di localhost diteruskan ke port PostgreSQL `5432` di container.
+Atur `PGHOST=127.0.0.1`, `PGPORT=5433`, `PGUSER=postgres`,
+`PGDATABASE=jalankita`, dan `PGPASSWORD` sesuai nilai
+`POSTGRES_PASSWORD` pada `~/proyek/.env` di `server/.env`.
+Volume Docker menyimpan data database di antara restart container.
 
 ### 2. Backend
 
